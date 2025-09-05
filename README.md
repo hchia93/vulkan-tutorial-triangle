@@ -1,20 +1,17 @@
-# Vulkan Triangle, a tutorial walkthrough / learning project
+# Vulkan Triangle
+[![Build Status](https://github.com/hchia93/vulkan-tutorial-triangle/actions/workflows/build.yml/badge.svg)](https://github.com/hchia93/vulkan-tutorial-triangle/actions/workflows/build.yml)
+![WIP](https://img.shields.io/badge/Work_in_Progress-ongoing-orange?logo=github&logoColor=white)
 
-This repository serves as my **Vulkan** learning project. The primary goal is to complete the tutorial [vulkan-tutorial.com](https://vulkan-tutorial.com/Drawing_a_triangle), understand the concepts, and able to render a legendary triangle at the end of the tutorial.
+This is  **Vulkan** learning project. 
 
-The original project setup required to setup `glm`, `glfw` and `VulkanSDK` dependencies. 
-This will be managed by the `vcpkg.json` along with `generator.bat`.
+The primary goal is to complete the tutorial [vulkan-tutorial.com](https://vulkan-tutorial.com/Drawing_a_triangle), understand the concepts, and able to render a legendary triangle at the end of the tutorial.
 
-
-> **⚠️ Work-In-Progress** :
-> This project is currently incomplete as I am still working through the tutorial. The application may crash or not render a triangle yet. This is expected behavior until all the tutorial steps are implemented.
-
+Project setup from tutorial requires `glm`, `glfw` and `VulkanSDK` dependencies and these dependencies are  managed by `vcpkg`.
 
 > **⚠️ Windows-Only Project**
 > This project is configured for a **Windows-only** environment.
 
 ## Project Structure
-
 ```
 vulkan-tutorial-triangle/
 ├── CMakeLists.txt         # CMake build configuration
