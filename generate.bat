@@ -73,7 +73,7 @@ if not exist "generated-vs" (
 cd generated-vs
 
 echo [INFO] Generating Visual Studio solution...
-cmake .. -DCMAKE_TOOLCHAIN_FILE="%VCPKG_ROOT%/scripts/buildsystems/vcpkg.cmake" -G "Visual Studio 17 2022" -A x64
+cmake .. -DCMAKE_TOOLCHAIN_FILE="%VCPKG_ROOT%/scripts/buildsystems/vcpkg.cmake" -G "Visual Studio 18 2026" -A x64
 
 if errorlevel 1 (
     echo [ERROR] CMake configuration failed!
